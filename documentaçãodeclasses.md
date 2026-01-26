@@ -23,21 +23,52 @@ A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atr
 # 4. Dicionário de Dados
 Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descrição e regras de negócio.
 
-|Classe|Atributo|Tipo|Descrição|Regras/Restrições|
-|------|--------|----|---------|-----------------|
-|Pessoa|nome|String(100)|Nome completo da pessoa.|Obrigatório|
-||email|String(100)|Email para login e notificações.|Obrigatório,Único|
-||||||
-|Aluno|matricula|String(50)|Matrícula única do aluno.|Chave primária|
-||||||
-|Curso|nomeCurso|string(100)|Nome que representa o curso|Obrigatório,Único|
-||||||
-|Cargo|cargo|string(50)|Guarda o nome do Cargo do servidor|Obrigatório,Único|
-||||||
-|Responsavel|contato|string(100)|Guarda os tipos de contatos do responsável|Obrigatório|
-||||||
-|Assinatura|assinatura|string(100)|Guarda assinaturas realizadas|Obrigatório,Único|
-||||||
-|Avertencia|dataAdvertencia|string(20)|Guarda datas de Advertência realizada pelo o aluno|Obrigatório|
-||||||
-|Penalidade|ocorrencia|string(50)|Guarda ocorrências feita pelo aluno|Obrigatório|
+Pessoa | Tipo | Tamanho | Descrição | Regras / Restrições
+-- | -- | -- | -- | --
+nome | String | 100 | Nome completo da pessoa | Obrigatório
+matricula | String | 50 | Identificador da pessoa no sistema | Obrigatório
+dataNascimento | Date | — | Data de nascimento da pessoa | Obrigatório
+
+Usuario | Tipo | Tamanho | Descrição | Regras / Restrições
+-- | -- | -- | -- | --
+acesso | String | 100 | Nome de usuário para acesso ao sistema | Obrigatório, Único
+senha | String | 100 | Senha de autenticação do usuário | Obrigatório
+
+Aluno| Tipo | Tamanho | Descrição | Regras / Restrições
+-- | -- | -- | -- | --
+matricula | String | 50 | Matrícula única do aluno | Obrigatório, Chave Primária
+curso | Curso | — | Curso no qual o aluno está matriculado | Obrigatório
+
+Curso | Tipo | Tamanho | Descrição | Regras / Restrições
+-- | -- | -- | -- | --
+nomeCurso | String | 100 | Nome que representa o curso | Obrigatório, Único
+
+Servidor | Tipo | Tamanho | Descrição | Regras / Restrições
+-- | -- | -- | -- | --
+cargo | Cargo | — | Cargo exercido pelo servidor | Obrigatório
+
+Cargo | Tipo | Tamanho | Descrição | Regras / Restrições
+-- | -- | -- | -- | --
+cargo | String | 50 | Nome do cargo do servidor | Obrigatório, Único
+permissao | Boolean | — | Define se o cargo possui permissão administrativa | Obrigatório
+
+
+Responsavel | Tipo | Tamanho | Descrição | Regras / Restrições
+-- | -- | -- | -- | --
+contato | String | 100 | Informações de contato do responsável | Obrigatório
+
+Advertencia | Tipo | Tamanho | Descrição | Regras / Restrições
+-- | -- | -- | -- | --
+tipoAdvertencia | String | 50 | Tipo de advertência aplicada | Obrigatório
+grauAdvertencia | String | 30 | Grau da advertência (leve, média, grave) | Obrigatório
+dataAdvertencia | String | 20 | Data em que a advertência foi aplicada | Obrigatótrio
+
+Penalidade | Tipo | Tamanho | Descrição | Regras / Restrições
+-- | -- | -- | -- | --
+dataPenalidade | String | 20 | Data da penalidade aplicada | Obrigatório
+ocorrencia | String | 50 | Descrição da ocorrência da penalidade | Obrigatório
+
+Assinatura| Tipo | Tamanho | Descrição | Regras / Restrições
+-- | -- | -- | -- | --
+assinatura | String | 100 | Registro da assinatura realizada | Obrigatório, Único
+dataAssinatura | DateTime | — | Data e hora da assinatura | Obrigatório
