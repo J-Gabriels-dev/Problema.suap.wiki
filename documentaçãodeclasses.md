@@ -18,8 +18,9 @@ A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atr
 |Cargo|Uma Classe independente que tem associação com Servidor|cargo,permissão(De acordo com o cargo dentro do sistema o usuário tem acessos diferentes|
 |Responsavel|Subclasse que herda de pessoa suas características representando o responsável|contato|
 |Assinatura|Classe independente onde representa as assinaturas dos usuários|dataAssinatura,assinatura|
-|Advertencia|Uma classe que guarda a ocorrência que o aluno fez|tipoAdvertencia,grauAdvertencia,dataAdvertencia|
-|Penalidade|Uma Classe independente que guarda a penalidade que o aluno sofreu|dataPenalidade,ocorrência|
+|Infracao|Uma classe que guarda a ocorrência que o aluno fez|tipoInfracao,grauInfracao,dataInfracao,status|
+|Penalidade|Uma Classe independente que guarda a penalidade que o aluno sofreu|dataPenalidade,ocorrência,prazo|
+|Notificacao|Após finalizar o processo de assinatura gera uma notificação pro responsável e aluno.|idNotificacao|
 # 4. Dicionário de Dados
 Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descrição e regras de negócio.
 
@@ -57,11 +58,11 @@ Responsavel | Tipo | Tamanho | Descrição | Regras / Restrições
 -- | -- | -- | -- | --
 contato | String | 100 | Informações de contato do responsável | Obrigatório
 
-Advertencia | Tipo | Tamanho | Descrição | Regras / Restrições
+Infracao | Tipo | Tamanho | Descrição | Regras / Restrições
 -- | -- | -- | -- | --
-tipoAdvertencia | String | 50 | Tipo de advertência aplicada | Obrigatório
-grauAdvertencia | String | 30 | Grau da advertência (leve, média, grave) | Obrigatório
-dataAdvertencia | String | 20 | Data em que a advertência foi aplicada | Obrigatótrio
+tipoInfracao | String | 50 | Tipo de advertência aplicada | Obrigatório
+grauInfracao | String | 30 | Grau da advertência (leve, média, grave) | Obrigatório
+dataInfracao | String | 20 | Data em que a advertência foi aplicada | Obrigatótrio
 
 Penalidade | Tipo | Tamanho | Descrição | Regras / Restrições
 -- | -- | -- | -- | --
@@ -72,3 +73,7 @@ Assinatura| Tipo | Tamanho | Descrição | Regras / Restrições
 -- | -- | -- | -- | --
 assinatura | String | 100 | Registro da assinatura realizada | Obrigatório, Único
 dataAssinatura | DateTime | — | Data e hora da assinatura | Obrigatório
+
+Notificacao| Tipo | Tamanho | Descrição | Regras / Restrições
+-- | -- | -- | -- | --
+idNotificacao | int | 100 | IdentificadorDaNotificacao | Obrigatório, Único
