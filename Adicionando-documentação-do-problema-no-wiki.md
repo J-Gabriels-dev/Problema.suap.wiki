@@ -50,8 +50,7 @@ Aluno/Responsáveis consultar infrações
 
 6.1 Diagrama de Casos de Uso
    
-![Diagrama](<img width="561" height="342" alt="Diagrama aula aps drawio(4)" src="https://github.com/user-attachments/assets/1e4b827b-fe28-4f46-99fc-a77a2bdb4244" />
-)
+<img width="821" height="551" alt="Image" src="https://github.com/user-attachments/assets/8920e25d-a03c-40c6-b634-d2cc5b733766" />
 
 
 6.2 Fluxo de Casos de Uso
