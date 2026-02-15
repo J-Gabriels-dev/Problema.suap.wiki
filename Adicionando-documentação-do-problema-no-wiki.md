@@ -5,6 +5,7 @@ Desenvolvendo melhorias para digitalizar o processo de advertências
 -  Cadastro simultâneo de infrações escolares
 -  Responsável seja alertado a cada ocorrência
 2. Problema
+
 2.1 Instrução do Problema
 O problema é:  As falhas que ocorrem de alunos com infrações não serem punidos
 descrever o problema: Alunos que excederem o limite de ocorrência não comunica os pais/alunos não cadastrados as ocorrências
